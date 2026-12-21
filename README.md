@@ -1,4 +1,4 @@
-# olist-delivery-analysis
+
 # Olist Delivery Performance Analysis (SQL)
 
 ## Objective
